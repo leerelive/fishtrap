@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/img/banner.svg" alt="Fishtrap 忘言 — 意を得て言を忘る" width="100%"></p>
 
 <p align="center">
-  <a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.es.md">Español</a> · <b>日本語</b>
+  <a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.es.md">Español</a> · <b>日本語</b>
 </p>
 
 <p align="center">

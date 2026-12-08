@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/img/banner.svg" alt="Fishtrap 忘言 — cuando tienes el sentido, olvida las palabras" width="100%"></p>
 
 <p align="center">
-  <a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <b>Español</b> · <a href="README.ja.md">日本語</a>
+  <a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <b>Español</b> · <a href="README.ja.md">日本語</a>
 </p>
 
 <p align="center">
