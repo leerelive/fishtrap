@@ -197,7 +197,7 @@ Qué se envía a partir de entonces: la palabra que hay que comprobar con la fra
 
 ### Ejemplos
 
-**Un artículo ajeno a tu campo.** Conoces la terminología, no el vocabulario académico general. Tras la calibración, Fishtrap aprende exactamente eso: deja en paz *stochastic* y *latent*; glosa *albeit*, *ostensibly* y *commensurate*. El esquema de la ficha de página te dice qué secciones leer con detenimiento.
+**Un artículo de tu propio campo.** Conoces la terminología, no el vocabulario académico general. Tras la calibración, Fishtrap aprende exactamente eso: deja en paz *stochastic* y *latent*; glosa *albeit*, *ostensibly* y *commensurate*. El esquema de la ficha de página te dice qué secciones leer con detenimiento.
 
 **Las noticias de la mañana.** La política y la economía traen palabras que los manuales rara vez enseñan: *filibuster*, *incumbent*, *windfall*. El diccionario da una primera glosa al instante; tu modelo corrige *incumbent* de «obligatorio» a «titular del cargo» por la frase en la que aparece.
 

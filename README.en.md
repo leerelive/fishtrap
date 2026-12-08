@@ -197,7 +197,7 @@ What is sent once you do this: the word to check with its surrounding sentence, 
 
 ### Examples
 
-**A paper outside your field.** You know the terms of art, not the general academic vocabulary. After calibration Fishtrap learns exactly that: *stochastic* and *latent* are left alone; *albeit*, *ostensibly* and *commensurate* get glosses. The page card's outline tells you which sections to read closely.
+**A paper in your own field.** You know the terms of art, not the general academic vocabulary. After calibration Fishtrap learns exactly that: *stochastic* and *latent* are left alone; *albeit*, *ostensibly* and *commensurate* get glosses. The page card's outline tells you which sections to read closely.
 
 **The morning news.** Politics and economics bring words textbooks rarely teach — *filibuster*, *incumbent*, *windfall*. The dictionary gives a first gloss instantly; your model corrects *incumbent* from "obligatory" to "current office-holder" because of the sentence it is in.
 

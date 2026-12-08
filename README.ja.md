@@ -197,7 +197,7 @@ npm run prepare:resources   # 辞書（約 66 MB）をダウンロードして�
 
 ### 例
 
-**専門外の論文。** 術語は分かるが、一般的な学術語彙には弱い。キャリブレーションのあと、Fishtrap はまさにそれを学びます。*stochastic* や *latent* はそのまま、*albeit*、*ostensibly*、*commensurate* には注が付きます。ページカードの構成が、どの節を丁寧に読むべきかを教えてくれます。
+**自分の専門分野の論文。** 術語は分かるが、一般的な学術語彙には弱い。キャリブレーションのあと、Fishtrap はまさにそれを学びます。*stochastic* や *latent* はそのまま、*albeit*、*ostensibly*、*commensurate* には注が付きます。ページカードの構成が、どの節を丁寧に読むべきかを教えてくれます。
 
 **朝のニュース。** 政治や経済には、教科書ではあまり教わらない語が出てきます——*filibuster*、*incumbent*、*windfall*。辞書がまず注を出し、あなたのモデルが文を見て *incumbent* を「義務的な」から「現職者」に直します。
 
