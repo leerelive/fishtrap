@@ -1,0 +1,446 @@
+{
+  "schemaVersion": 1,
+  "version": "display-corrections-20261117-v3",
+  "scope": "Reviewed lexical senses and display references layered over frozen ECDICT; legal original senses are retained.",
+  "compactDictionarySha256": "7c8ef30b72313b9ac49bb4604cb645e4f6b5f16700f081a17aad35112f113838",
+  "sourceCsvSha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+  "digestEncoding": "SHA256(UTF8(JSON.stringify({word,translation}))) for compact entry; sourceEntrySha256 uses frozenEntry key order w,p,s,t,d,x.",
+  "applicationGuard": "Exact lemma and original compact gloss must match before application. Digests are audit records; runtime uses exact raw-value matching.",
+  "entries": {
+    "ostensibly": {
+      "id": "display-review-20261114-ostensibly",
+      "lemma": "ostensibly",
+      "displayGloss": "表面上",
+      "expectedRawGloss": "可公开；显然",
+      "compactEntrySha256": "c2c2dd812ce5c233ad8e83f4cb3547463bb8abf0e83bc4cd029089b4dae273fa",
+      "sourceEntrySha256": "e62d572137be24ef48925a7bda11ee146ec081d55505aa9e60bff30cd8aba447",
+      "frozenEntry": {
+        "w": "ostensibly",
+        "p": "",
+        "s": "",
+        "t": "adv. 可公开, 显然, 表面, 外表, 诡称, 假装",
+        "d": "r from appearances alone",
+        "x": ""
+      },
+      "reason": "根代理依据冻结英文定义核对，修正旧简表机械截取的展示义。",
+      "evidenceUrls": [
+        "https://github.com/skywind3000/ECDICT/tree/9c46923fb81a2eb6c264a3a1689562ea7bc56b6a"
+      ],
+      "reviewType": "model_direct_review_not_human_review",
+      "reviewedBy": "root_agent",
+      "approvedAt": "2026-11-14",
+      "semanticPolicy": {
+        "pos": "adv",
+        "priority": "reviewed_first",
+        "retiredCandidateIds": [
+          "ostensibly:zh:0:0:0",
+          "ostensibly:zh:0:0:1",
+          "ostensibly:zh:0:0:2",
+          "ostensibly:zh:0:0:3",
+          "ostensibly:zh:0:0:4",
+          "ostensibly:zh:0:0:5"
+        ],
+        "retainOtherOriginalCandidates": true,
+        "approvedBy": "root_agent_direct_entry_review",
+        "approvedAt": "2026-11-14"
+      }
+    },
+    "epistemic": {
+      "id": "display-review-20261114-epistemic",
+      "lemma": "epistemic",
+      "displayGloss": "与知识有关的",
+      "expectedRawGloss": "认识的",
+      "compactEntrySha256": "f1eb86b7f04c4a27093287c3429576a91bba1cbe5e4600e27c36acf67856c5fe",
+      "sourceEntrySha256": "b0c9632a9484fdad3170f55716bdc30fa35cfb85f0d2abef10a4916670735730",
+      "frozenEntry": {
+        "w": "epistemic",
+        "p": ",epi'sti:mik",
+        "s": "",
+        "t": "a. 认识的",
+        "d": "a. of or relating to epistemology",
+        "x": ""
+      },
+      "reason": "根代理核对知识关系用法后批准的通用展示义。",
+      "evidenceUrls": [
+        "https://github.com/skywind3000/ECDICT/tree/9c46923fb81a2eb6c264a3a1689562ea7bc56b6a"
+      ],
+      "reviewType": "model_direct_review_not_human_review",
+      "reviewedBy": "root_agent",
+      "approvedAt": "2026-11-14",
+      "semanticPolicy": {
+        "pos": "adj",
+        "priority": "reviewed_first",
+        "retiredCandidateIds": [
+          "epistemic:zh:0:0:0"
+        ],
+        "retainOtherOriginalCandidates": true,
+        "approvedBy": "root_agent_direct_entry_review",
+        "approvedAt": "2026-11-14"
+      }
+    },
+    "falsifiability": {
+      "id": "display-review-20261114-falsifiability",
+      "lemma": "falsifiability",
+      "displayGloss": "可证伪性",
+      "expectedRawGloss": "可证伪性；非此则伪",
+      "compactEntrySha256": "8ebc0f13b6bd40ed4f0626a2b4ea8050871bef35927d627f1cb08c0010554372",
+      "sourceEntrySha256": "b71cabebff30307e21ae3b5fbb654bf5f71e11de096096ee1d02cff5674443e2",
+      "frozenEntry": {
+        "w": "falsifiability",
+        "p": "ˌfɒsɪfaɪə'bɪlɪtɪ",
+        "s": "",
+        "t": " [医]可证伪性对某一科学结论确立的验证标准, 非此则伪。; 可否认性",
+        "d": "",
+        "x": ""
+      },
+      "reason": "根代理核对原始中文条目开头及APA定义后保留术语完整短义。",
+      "evidenceUrls": [
+        "https://github.com/skywind3000/ECDICT/tree/9c46923fb81a2eb6c264a3a1689562ea7bc56b6a",
+        "https://dictionary.apa.org/falsifiability"
+      ],
+      "reviewType": "model_direct_review_not_human_review",
+      "reviewedBy": "root_agent",
+      "approvedAt": "2026-11-14",
+      "semanticPolicy": {
+        "pos": "n",
+        "priority": "reviewed_first",
+        "retiredCandidateIds": [
+          "falsifiability:zh:0:0:0",
+          "falsifiability:zh:0:0:1",
+          "falsifiability:zh:0:0:2"
+        ],
+        "retainOtherOriginalCandidates": true,
+        "approvedBy": "root_agent_direct_entry_review",
+        "approvedAt": "2026-11-14"
+      }
+    },
+    "mitigate": {
+      "id": "display-review-20261114-mitigate",
+      "lemma": "mitigate",
+      "displayGloss": "减轻",
+      "expectedRawGloss": "温和；缓和",
+      "compactEntrySha256": "1931572f334a739bc5342ea36182ae18da60921238acb74dbb006ab0690104c0",
+      "sourceEntrySha256": "7cabb3985e8c8a6f8e46e596aac1dfe818fec2abcd37ac2431cf9ee341a7c15a",
+      "frozenEntry": {
+        "w": "mitigate",
+        "p": "'mitigeit",
+        "s": "",
+        "t": "vt. 温和, 缓和, 减轻\\n[医] 缓和, 减轻",
+        "d": "v. make less severe or harsh",
+        "x": "d:mitigated/i:mitigating/p:mitigated/3:mitigates"
+      },
+      "reason": "根代理核对冻结英文定义及原始中文包含的减轻义，避免展示温和这一机械首义。",
+      "evidenceUrls": [
+        "https://github.com/skywind3000/ECDICT/tree/9c46923fb81a2eb6c264a3a1689562ea7bc56b6a"
+      ],
+      "reviewType": "model_direct_review_not_human_review",
+      "reviewedBy": "root_agent",
+      "approvedAt": "2026-11-14",
+      "semanticPolicy": {
+        "pos": "v",
+        "priority": "reviewed_first",
+        "retiredCandidateIds": [
+          "mitigate:zh:0:0:0"
+        ],
+        "retainOtherOriginalCandidates": true,
+        "approvedBy": "root_agent_direct_entry_review",
+        "approvedAt": "2026-11-14"
+      }
+    },
+    "cryosphere": {
+      "id": "display-review-20261114-cryosphere",
+      "lemma": "cryosphere",
+      "displayGloss": "冰冻圈",
+      "expectedRawGloss": "低温层",
+      "compactEntrySha256": "baa2f496bf7ba8ad15539dab9017ff294e313b1f248f67158758ec42ab7b7ead",
+      "sourceEntrySha256": "7df09ca5e7a459b62f20b004135f49de8f38b9f1217b43f6063d87daabd1e69c",
+      "frozenEntry": {
+        "w": "cryosphere",
+        "p": "'kraiәsfiә",
+        "s": "",
+        "t": "低温层",
+        "d": "",
+        "x": ""
+      },
+      "reason": "根代理核对NOAA地球系统冰冻水部分的定义后批准术语勘误。",
+      "evidenceUrls": [
+        "https://github.com/skywind3000/ECDICT/tree/9c46923fb81a2eb6c264a3a1689562ea7bc56b6a",
+        "https://oceanservice.noaa.gov/facts/cryosphere.html"
+      ],
+      "reviewType": "model_direct_review_not_human_review",
+      "reviewedBy": "root_agent",
+      "approvedAt": "2026-11-14",
+      "semanticPolicy": {
+        "pos": "n",
+        "priority": "reviewed_first",
+        "retiredCandidateIds": [
+          "cryosphere:zh:0:0:0"
+        ],
+        "retainOtherOriginalCandidates": true,
+        "approvedBy": "root_agent_direct_entry_review",
+        "approvedAt": "2026-11-14"
+      }
+    },
+    "anthropogenic": {
+      "id": "display-review-20261114-anthropogenic",
+      "lemma": "anthropogenic",
+      "displayGloss": "人为的",
+      "expectedRawGloss": "人类发生的；人类起源的",
+      "compactEntrySha256": "cb8d71140ad9332ba001179e4c1647abee54fe5adcc8e6b00fb3d2df69b24aa6",
+      "sourceEntrySha256": "f8c97c10486eb6ffc6a00d05beca682105c80b7d38fa28d3d55550e3a73db371",
+      "frozenEntry": {
+        "w": "anthropogenic",
+        "p": "",
+        "s": "",
+        "t": "[医] 人类发生的, 人类起源的",
+        "d": "a of or relating to the study of the origins and development of human beings",
+        "x": ""
+      },
+      "reason": "根代理核对EIA caused by human activity定义后批准通用展示勘误。",
+      "evidenceUrls": [
+        "https://github.com/skywind3000/ECDICT/tree/9c46923fb81a2eb6c264a3a1689562ea7bc56b6a",
+        "https://www.eia.gov/tools/glossary/index.php?id=Anthropogenic"
+      ],
+      "reviewType": "model_direct_review_not_human_review",
+      "reviewedBy": "root_agent",
+      "approvedAt": "2026-11-14",
+      "semanticPolicy": {
+        "pos": "adj",
+        "priority": "reviewed_first",
+        "retiredCandidateIds": [
+          "anthropogenic:zh:0:0:0",
+          "anthropogenic:zh:0:0:1"
+        ],
+        "retainOtherOriginalCandidates": true,
+        "approvedBy": "root_agent_direct_entry_review",
+        "approvedAt": "2026-11-14"
+      }
+    },
+    "sedimentary": {
+      "id": "display-review-20261114-sedimentary",
+      "lemma": "sedimentary",
+      "displayGloss": "沉积的",
+      "expectedRawGloss": "沉渣的；沉淀物的",
+      "compactEntrySha256": "864956deb14ea7e0e647f97325e2455cbc63ecc0b33cd543bc79125ce3314215",
+      "sourceEntrySha256": "e9bc20083cd7c4395f151ed3da82f3f08c2c815d001e2e0f94d90e7f961a9520",
+      "frozenEntry": {
+        "w": "sedimentary",
+        "p": ".sedi'mentәri",
+        "s": "",
+        "t": "a. 沉渣的, 沉淀物的, 由沉淀物所生成的\\n[医] 沉淀的, 沉积的, 沉降的",
+        "d": "a. resembling or containing or formed by the accumulation of sediment",
+        "x": ""
+      },
+      "reason": "根代理核对原中文包含的沉积义及英文accumulation of sediment后批准。",
+      "evidenceUrls": [
+        "https://github.com/skywind3000/ECDICT/tree/9c46923fb81a2eb6c264a3a1689562ea7bc56b6a"
+      ],
+      "reviewType": "model_direct_review_not_human_review",
+      "reviewedBy": "root_agent",
+      "approvedAt": "2026-11-14",
+      "semanticPolicy": {
+        "pos": "adj",
+        "priority": "reviewed_first",
+        "retiredCandidateIds": [],
+        "retainOtherOriginalCandidates": true,
+        "approvedBy": "root_agent_direct_entry_review",
+        "approvedAt": "2026-11-14"
+      }
+    },
+    "definitive": {
+      "id": "display-review-20261114-definitive",
+      "lemma": "definitive",
+      "displayGloss": "决定性的",
+      "expectedRawGloss": "限定词；限定的",
+      "compactEntrySha256": "84e9e0d1bab74cc5162705da2e7e0f2f8a8adfdbaff240995572397c47dd3ec6",
+      "sourceEntrySha256": "5966ae2c051e9910cc998b63314905f4b83acc178f7d5ae5abe4d825e6049cf6",
+      "frozenEntry": {
+        "w": "definitive",
+        "p": "di'finitiv",
+        "s": "",
+        "t": "n. 限定词\\na. 限定的, 决定性的",
+        "d": "s. clearly defined or formulated\\ns. supplying or being a final or conclusive settlement",
+        "x": "s:definitives/3:definitives"
+      },
+      "reason": "根代理核对原条目形容词义及final/conclusive settlement定义后批准，避免混入名词限定词。",
+      "evidenceUrls": [
+        "https://github.com/skywind3000/ECDICT/tree/9c46923fb81a2eb6c264a3a1689562ea7bc56b6a"
+      ],
+      "reviewType": "model_direct_review_not_human_review",
+      "reviewedBy": "root_agent",
+      "approvedAt": "2026-11-14",
+      "semanticPolicy": {
+        "pos": "adj",
+        "priority": "reviewed_first",
+        "retiredCandidateIds": [],
+        "retainOtherOriginalCandidates": true,
+        "approvedBy": "root_agent_direct_entry_review",
+        "approvedAt": "2026-11-14"
+      }
+    },
+    "millennia": {
+      "id": "display-review-20261114-millennia",
+      "lemma": "millennia",
+      "displayGloss": "千年",
+      "expectedRawGloss": "一千年；千年周年",
+      "compactEntrySha256": "eb29187ef789ac437dba1c85b2b899d4871fc40e97b920f6172b7c44f244708b",
+      "sourceEntrySha256": "e6150001034df6023f2ced8f7d5cc7dd8e5af94e0faf4dcb57aaeeb8e6f2d2ca",
+      "frozenEntry": {
+        "w": "millennia",
+        "p": "mi'leniә",
+        "s": "",
+        "t": "一千年, 千年周年纪念日, 千年庆典, 千年期, (喻)太平盛世, 想象中的黄金时代",
+        "d": "n a span of 1000 years\\nn (New Testament) in Revelations it is foretold that those faithful to Jesus will reign with Jesus over the earth for a thousand years; the meaning of these words have been much debated; some denominations (e.g. Jehovah's Witnesses) expect it to be a thousand years of justice and peace and happiness\\nn the 1000th anniversary (or the celebration of it)",
+        "x": "s:millennia/0:millennia/1:s"
+      },
+      "reason": "根代理核对span of 1000 years的时间长度义后批准，避免混入周年纪念义；不改数或词形索引。",
+      "evidenceUrls": [
+        "https://github.com/skywind3000/ECDICT/tree/9c46923fb81a2eb6c264a3a1689562ea7bc56b6a"
+      ],
+      "reviewType": "model_direct_review_not_human_review",
+      "reviewedBy": "root_agent",
+      "approvedAt": "2026-11-14",
+      "semanticPolicy": {
+        "pos": "n",
+        "priority": "reviewed_first",
+        "retiredCandidateIds": [],
+        "retainOtherOriginalCandidates": true,
+        "approvedBy": "root_agent_direct_entry_review",
+        "approvedAt": "2026-11-14"
+      }
+    },
+    "tons": {
+      "id": "display-review-20261114-tons",
+      "lemma": "tons",
+      "displayGloss": "吨",
+      "expectedRawGloss": "大量；许多",
+      "compactEntrySha256": "f8750b223b1dfdf2d9f1ec3bba462c808f01564e054b0e41f98509223afd5a8b",
+      "sourceEntrySha256": "fea1d71372c554e5653ba1a1d26dcd038ac8fa47894701eafd6cd3e90f74ba80",
+      "frozenEntry": {
+        "w": "tons",
+        "p": "",
+        "s": "",
+        "t": "n. 吨；大量；许多（ton的复数形式）",
+        "d": "n. a large number or amount",
+        "x": "0:ton/1:s"
+      },
+      "reason": "根代理核对原始中文首项“吨”批准的展示首义；不覆盖tons of表示大量的用法。",
+      "evidenceUrls": [
+        "https://github.com/skywind3000/ECDICT/tree/9c46923fb81a2eb6c264a3a1689562ea7bc56b6a"
+      ],
+      "reviewedGlossMethod": "source_based_erratum",
+      "reviewType": "model_direct_review_not_human_review",
+      "reviewedBy": "root_agent",
+      "approvedAt": "2026-11-14",
+      "semanticPolicy": {
+        "pos": "n",
+        "priority": "reviewed_first",
+        "retiredCandidateIds": [],
+        "retainOtherOriginalCandidates": true,
+        "approvedBy": "root_agent_direct_entry_review",
+        "approvedAt": "2026-11-14"
+      }
+    },
+    "heat-trapping": {
+      "id": "display-review-20261114-heat-trapping",
+      "lemma": "heat-trapping",
+      "displayGloss": "留住热量的",
+      "expectedRawGloss": "吸热的",
+      "compactEntrySha256": "77ff9a83872530d94d82ea7fd40b6c11567758c1029dc2c389796f72215e6108",
+      "sourceEntrySha256": "30b0adc1dbc017b10a9f94fbb2d265a63ac66e37ea819c7e9033f2112f3d9706",
+      "frozenEntry": {
+        "w": "heat-trapping",
+        "p": "'hi:ttr'æpɪŋ",
+        "s": "",
+        "t": "adj. 吸热的",
+        "d": "",
+        "x": ""
+      },
+      "reason": "根代理据NASA温室效应说明撰写的科学短解释，不是复制冻结英文字典释义。",
+      "evidenceUrls": [
+        "https://github.com/skywind3000/ECDICT/tree/9c46923fb81a2eb6c264a3a1689562ea7bc56b6a",
+        "https://science.nasa.gov/climate-change/faq/what-is-the-greenhouse-effect/"
+      ],
+      "reviewedGlossMethod": "root_authored_short_explanation",
+      "reviewType": "model_direct_review_not_human_review",
+      "reviewedBy": "root_agent",
+      "approvedAt": "2026-11-14",
+      "semanticPolicy": {
+        "pos": "adj",
+        "priority": "reviewed_first",
+        "retiredCandidateIds": [
+          "heat-trapping:zh:0:0:0"
+        ],
+        "retainOtherOriginalCandidates": true,
+        "approvedBy": "root_agent_direct_entry_review",
+        "approvedAt": "2026-11-14"
+      }
+    },
+    "preprint": {
+      "id": "sense-review-20261117-preprint-noun",
+      "lemma": "preprint",
+      "displayGloss": "预印本",
+      "expectedRawGloss": "预印",
+      "compactEntrySha256": "0aa20b5510d188b292ca0a86680645b3419949031d59a33d51522f1fd0de8c4e",
+      "sourceEntrySha256": "617a71d38b78e32a9d5e8e17bf2166dbf316ba809035f12cc516dddf5b72d83b",
+      "frozenEntry": {
+        "w": "preprint",
+        "p": "'pri:.print. pri:'print",
+        "s": "",
+        "t": "vt. 预印",
+        "d": "",
+        "x": "d:preprinted/s:preprints/p:preprinted"
+      },
+      "reason": "执行代理直接审阅本地词典原行和Wiktionary固定修订：原词典仅vt.预印，补充学术论文名词义预印本，保留原动词候选。",
+      "evidenceUrls": [
+        "https://en.wiktionary.org/w/index.php?title=preprint&oldid=93100229#English",
+        "https://arxiv.org/html/2609.14858v2"
+      ],
+      "reviewType": "model_direct_review_not_human_review",
+      "reviewedBy": "root_agent",
+      "approvedAt": "2026-11-17",
+      "semanticPolicy": {
+        "pos": "n",
+        "priority": "reviewed_first",
+        "retiredCandidateIds": [],
+        "retainOtherOriginalCandidates": true,
+        "approvedBy": "root_agent_direct_entry_review",
+        "approvedAt": "2026-11-17"
+      }
+    },
+    "open-ended": {
+      "id": "sense-review-20261117-open-ended-unbounded",
+      "lemma": "open-ended",
+      "displayGloss": "开放式的",
+      "expectedRawGloss": "可修订的；可调整的",
+      "compactEntrySha256": "2caa245bb266f30a82c2aa86c5e8e115fb2c23c9f3dab358c8e9797c08bd0062",
+      "sourceEntrySha256": "686378af992b50bf872d76eee68a506905f146d78be8c640356af3ec69d237fe",
+      "frozenEntry": {
+        "w": "open-ended",
+        "p": "",
+        "s": "",
+        "t": "a. 可修订的, 可调整的, 无确定答案的, 末端开口的, 自由回答的\\n[计] 可扩充的",
+        "d": "s. without fixed limits or restrictions\\ns. allowing for a spontaneous response\\ns. allowing for future changes or revisions",
+        "x": ""
+      },
+      "reason": "执行代理直接审阅冻结英文定义without fixed limits or restrictions，补充开放式的，对应不设固定边界义。保留可调整、自由回答、末端开口等其它合法语境候选。",
+      "evidenceUrls": [
+        "https://github.com/skywind3000/ECDICT/tree/9c46923fb81a2eb6c264a3a1689562ea7bc56b6a"
+      ],
+      "reviewedGlossMethod": "root_authored_short_explanation",
+      "reviewType": "model_direct_review_not_human_review",
+      "reviewedBy": "root_agent",
+      "approvedAt": "2026-11-17",
+      "semanticPolicy": {
+        "pos": "adj",
+        "priority": "reviewed_first",
+        "retiredCandidateIds": [],
+        "retainOtherOriginalCandidates": true,
+        "approvedBy": "root_agent_direct_entry_review",
+        "approvedAt": "2026-11-17"
+      }
+    }
+  },
+  "semanticVersion": "reviewed-senses-20261117-v3",
+  "semanticScope": "Root-approved active/retired lexical candidates for lookup and model input; originals remain available for comparison."
+}

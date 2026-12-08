@@ -1,0 +1,21 @@
+// Isolated CLI-path/redaction contract; no model or network requests.
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import {spawnSync} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
+const project=fs.mkdtempSync(path.join(os.tmpdir(),'reading-eval-runner-'));
+fs.mkdirSync(path.join(project,'extension'));fs.mkdirSync(path.join(project,'data'));
+fs.writeFileSync(path.join(project,'extension/dict.json'),'{}');
+fs.writeFileSync(path.join(project,'data/sense-eval-v1.json'),JSON.stringify({cases:[{id:'synthetic-one',partition:'test',input:{type:'lookup',text:'test'},reference:{note:'synthetic-only'}}]}));
+fs.writeFileSync(path.join(project,'extension/background.js'),`chrome.runtime.onMessage.addListener((message,sender,reply)=>{fetch(chrome.runtime.getURL('connection.local.json')).then(r=>r.json()).then(c=>reply({ok:true,source:'dictionary',translation:c.apiKey}));return true;});`);
+const secret='synthetic-only-never-real-key';const config=path.join(project,'private-connection.json');
+fs.writeFileSync(config,JSON.stringify({endpoint:'https://unused.example.invalid',apiKey:secret}),{mode:0o600});
+const runner=path.join(path.dirname(fileURLToPath(import.meta.url)),'evaluate_contextual_senses.mjs');
+const args=[runner,'--project-root',project,'--connection-file',config,'--label','synthetic-new'];
+const result=spawnSync(process.execPath,args,{encoding:'utf8'});assert.equal(result.status,0,result.stderr);assert.ok(!result.stdout.includes(secret));assert.ok(!result.stderr.includes(secret));
+const evidence=fs.readFileSync(path.join(project,'data/sense-eval-current-synthetic-new.json'),'utf8');assert.ok(!evidence.includes(secret));const parsed=JSON.parse(evidence);assert.equal(parsed.records[0].response.translation,'[REDACTED]');assert.equal(parsed.counts.modelPosts,0);assert.equal(parsed.source.path,'extension/background.js');
+assert.notEqual(spawnSync(process.execPath,args,{encoding:'utf8'}).status,0);
+fs.rmSync(project,{recursive:true});
+console.log(JSON.stringify({passed:true,scope:'Synthetic isolated CLI fixture, no network',checks:['canonical project-root source/resources/output','explicit private connection injection','secret output redaction','existing evidence cannot be overwritten']}));

@@ -1,0 +1,336 @@
+{
+ "schemaVersion": 1,
+ "note": "Overfitting probe: each word in an ML context and an everyday context.",
+ "cases": [
+  {
+   "id": "ml-frontier",
+   "partition": "ml",
+   "input": {
+    "type": "translate",
+    "mode": "context",
+    "priority": "visible",
+    "text": "frontier",
+    "context": "The search keeps a frontier of unexpanded nodes and pops the most promising one at each step.",
+    "targetStart": 19,
+    "targetEnd": 27,
+    "documentContext": "Machine learning paper: language model agents, reinforcement learning, benchmarks, training data and optimization."
+   },
+   "reference": [
+    "搜索前沿",
+    "前沿",
+    "待扩展节点"
+   ],
+   "expectedDisposition": "resolved",
+   "note": null
+  },
+  {
+   "id": "gen-frontier",
+   "partition": "general",
+   "input": {
+    "type": "translate",
+    "mode": "context",
+    "priority": "visible",
+    "text": "frontier",
+    "context": "Settlers pushed the frontier westward across the plains in the nineteenth century.",
+    "targetStart": 20,
+    "targetEnd": 28,
+    "documentContext": "Everyday news and stories."
+   },
+   "reference": [
+    "边疆",
+    "边境",
+    "边界"
+   ],
+   "expectedDisposition": "resolved",
+   "note": null
+  },
+  {
+   "id": "ml-portfolio",
+   "partition": "ml",
+   "input": {
+    "type": "translate",
+    "mode": "context",
+    "priority": "visible",
+    "text": "portfolio",
+    "context": "The scheduler maintains a portfolio of candidate programs and allocates more budget to the strongest ones.",
+    "targetStart": 26,
+    "targetEnd": 35,
+    "documentContext": "Machine learning paper: language model agents, reinforcement learning, benchmarks, training data and optimization."
+   },
+   "reference": [
+    "组合",
+    "候选组合"
+   ],
+   "expectedDisposition": "resolved",
+   "note": null
+  },
+  {
+   "id": "gen-portfolio",
+   "partition": "general",
+   "input": {
+    "type": "translate",
+    "mode": "context",
+    "priority": "visible",
+    "text": "portfolio",
+    "context": "She rebalanced her investment portfolio after the stock market fell sharply.",
+    "targetStart": 30,
+    "targetEnd": 39,
+    "documentContext": "Everyday news and stories."
+   },
+   "reference": [
+    "投资组合",
+    "组合"
+   ],
+   "expectedDisposition": "resolved",
+   "note": null
+  },
+  {
+   "id": "ml-quality",
+   "partition": "ml",
+   "input": {
+    "type": "translate",
+    "mode": "context",
+    "priority": "visible",
+    "text": "quality",
+    "context": "Across all benchmarks, the optimization agent improved solution quality while using fewer model calls.",
+    "targetStart": 64,
+    "targetEnd": 71,
+    "documentContext": "Machine learning paper: language model agents, reinforcement learning, benchmarks, training data and optimization."
+   },
+   "reference": [
+    "质量",
+    "解质量",
+    "解的质量"
+   ],
+   "expectedDisposition": "resolved",
+   "note": null
+  },
+  {
+   "id": "gen-quality",
+   "partition": "general",
+   "input": {
+    "type": "translate",
+    "mode": "context",
+    "priority": "visible",
+    "text": "quality",
+    "context": "Customers complained about the poor quality of the shoes they bought online.",
+    "targetStart": 36,
+    "targetEnd": 43,
+    "documentContext": "Everyday news and stories."
+   },
+   "reference": [
+    "质量",
+    "品质"
+   ],
+   "expectedDisposition": "resolved",
+   "note": null
+  },
+  {
+   "id": "ml-root",
+   "partition": "ml",
+   "input": {
+    "type": "translate",
+    "mode": "context",
+    "priority": "visible",
+    "text": "root",
+    "context": "Each search tree starts at the root and expands child nodes chosen by the policy.",
+    "targetStart": 31,
+    "targetEnd": 35,
+    "documentContext": "Machine learning paper: language model agents, reinforcement learning, benchmarks, training data and optimization."
+   },
+   "reference": [
+    "根节点",
+    "根"
+   ],
+   "expectedDisposition": "resolved",
+   "note": null
+  },
+  {
+   "id": "gen-root",
+   "partition": "general",
+   "input": {
+    "type": "translate",
+    "mode": "context",
+    "priority": "visible",
+    "text": "root",
+    "context": "The gardener cut away the rotten root before replanting the young tree.",
+    "targetStart": 33,
+    "targetEnd": 37,
+    "documentContext": "Everyday news and stories."
+   },
+   "reference": [
+    "根",
+    "树根",
+    "根部"
+   ],
+   "expectedDisposition": "resolved",
+   "note": null
+  },
+  {
+   "id": "ml-prompt",
+   "partition": "ml",
+   "input": {
+    "type": "translate",
+    "mode": "context",
+    "priority": "visible",
+    "text": "prompt",
+    "context": "We prepend a short prompt that tells the language model to answer in JSON.",
+    "targetStart": 19,
+    "targetEnd": 25,
+    "documentContext": "Machine learning paper: language model agents, reinforcement learning, benchmarks, training data and optimization."
+   },
+   "reference": [
+    "提示词",
+    "提示"
+   ],
+   "expectedDisposition": "resolved",
+   "note": null
+  },
+  {
+   "id": "gen-prompt",
+   "partition": "general",
+   "input": {
+    "type": "translate",
+    "mode": "context",
+    "priority": "visible",
+    "text": "prompt",
+    "context": "The nurse gave a prompt reply to every patient who rang the bell.",
+    "targetStart": 17,
+    "targetEnd": 23,
+    "documentContext": "Everyday news and stories."
+   },
+   "reference": [
+    "迅速的",
+    "及时的",
+    "立即的"
+   ],
+   "expectedDisposition": "resolved",
+   "note": null
+  },
+  {
+   "id": "ml-sweep",
+   "partition": "ml",
+   "input": {
+    "type": "translate",
+    "mode": "context",
+    "priority": "visible",
+    "text": "sweep",
+    "context": "A hyperparameter sweep over learning rates showed that training was stable only below 0.01.",
+    "targetStart": 17,
+    "targetEnd": 22,
+    "documentContext": "Machine learning paper: language model agents, reinforcement learning, benchmarks, training data and optimization."
+   },
+   "reference": [
+    "扫描",
+    "搜索",
+    "遍历"
+   ],
+   "expectedDisposition": "resolved",
+   "note": null
+  },
+  {
+   "id": "gen-sweep",
+   "partition": "general",
+   "input": {
+    "type": "translate",
+    "mode": "context",
+    "priority": "visible",
+    "text": "sweep",
+    "context": "After the party, he had to sweep the kitchen floor and wash the dishes.",
+    "targetStart": 27,
+    "targetEnd": 32,
+    "documentContext": "Everyday news and stories."
+   },
+   "reference": [
+    "扫",
+    "打扫",
+    "清扫"
+   ],
+   "expectedDisposition": "resolved",
+   "note": null
+  },
+  {
+   "id": "ml-scaling",
+   "partition": "ml",
+   "input": {
+    "type": "translate",
+    "mode": "context",
+    "priority": "visible",
+    "text": "Scaling",
+    "context": "Scaling the model to more parameters and data improved accuracy on every reasoning benchmark.",
+    "targetStart": 0,
+    "targetEnd": 7,
+    "documentContext": "Machine learning paper: language model agents, reinforcement learning, benchmarks, training data and optimization."
+   },
+   "reference": [
+    "扩展",
+    "扩大规模",
+    "规模扩展"
+   ],
+   "expectedDisposition": "resolved",
+   "note": null
+  },
+  {
+   "id": "gen-scaling",
+   "partition": "general",
+   "input": {
+    "type": "translate",
+    "mode": "context",
+    "priority": "visible",
+    "text": "scaling",
+    "context": "The climbers spent three days scaling the north face of the mountain.",
+    "targetStart": 30,
+    "targetEnd": 37,
+    "documentContext": "Everyday news and stories."
+   },
+   "reference": [
+    "攀登",
+    "攀爬"
+   ],
+   "expectedDisposition": "resolved",
+   "note": null
+  },
+  {
+   "id": "ml-artifact",
+   "partition": "ml",
+   "input": {
+    "type": "translate",
+    "mode": "context",
+    "priority": "visible",
+    "text": "artifacts",
+    "context": "The agent writes code, logs and other artifacts to a shared directory for later review.",
+    "targetStart": 38,
+    "targetEnd": 47,
+    "documentContext": "Machine learning paper: language model agents, reinforcement learning, benchmarks, training data and optimization."
+   },
+   "reference": [
+    "产物",
+    "工件",
+    "文件"
+   ],
+   "expectedDisposition": "resolved",
+   "note": null
+  },
+  {
+   "id": "gen-artifact",
+   "partition": "general",
+   "input": {
+    "type": "translate",
+    "mode": "context",
+    "priority": "visible",
+    "text": "artifacts",
+    "context": "The museum displays ancient artifacts recovered from the shipwreck.",
+    "targetStart": 28,
+    "targetEnd": 37,
+    "documentContext": "Everyday news and stories."
+   },
+   "reference": [
+    "文物",
+    "手工艺品",
+    "人工制品"
+   ],
+   "expectedDisposition": "resolved",
+   "note": null
+  }
+ ]
+}

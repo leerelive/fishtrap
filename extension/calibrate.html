@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>词汇量校准 · 忘言</title>
+<style>
+:root{--bg:#f7f6f2;--card:#fff;--ink:#1d1d1b;--mute:#66645e;--line:#e2dfd6;--know:#2f6b4c;--unk:#b4471c;--mid:#9a7a12}
+@media (prefers-color-scheme:dark){:root{--bg:#17181a;--card:#202226;--ink:#ecebe6;--mute:#a4a29b;--line:#34363b;--know:#7cc39b;--unk:#f09a6e;--mid:#d9b44a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,"PingFang SC",sans-serif}
+main{max-width:620px;margin:0 auto;padding:28px 16px 60px}h1{font-size:22px;margin:0 0 6px}p{color:var(--mute);margin:6px 0}
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin:18px 0}.bar i{display:block;height:100%;width:0;background:var(--know);transition:width .2s}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px}
+.word{font:600 42px/1.2 Georgia,"Times New Roman",serif;text-align:center;margin:20px 0 30px}
+.btns{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:12px 6px;cursor:pointer}
+button kbd{display:block;font-size:12px;color:var(--mute)}.k{border-color:var(--know);color:var(--know)}.u{border-color:var(--unk);color:var(--unk)}.m{border-color:var(--mid);color:var(--mid)}
+.row{display:flex;justify-content:space-between;align-items:center;margin-top:14px;color:var(--mute);font-size:13px}
+#result{margin-top:16px}
+</style></head><body><main>
+<h1>词汇量校准</h1>
+<p>一次看一个词，凭第一感觉选：<b>认识</b>＝看到就知道大概意思。约 30 题、1–2 分钟；题目会根据你的回答自动调整难度。</p>
+<p>里面混有少量不存在的“假词”，别选认识。结果只保存在本机，之后你的查词和“我认识”会继续校准。</p>
+<div class="bar"><i id="prog"></i></div>
+<div class="card" id="stage">正在准备…</div>
+<div class="row"><span>键盘：F 认识 · 空格 模糊 · J 不认识 · ⌫ 撤回上一题</span><span id="count"></span></div>
+<div id="result" role="status" aria-live="polite"></div>
+<script src="store.js"></script><script src="calibrate.js"></script>
+</main></body></html>

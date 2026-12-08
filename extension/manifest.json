@@ -1,0 +1,63 @@
+{
+  "manifest_version": 3,
+  "name": "忘言 Fishtrap",
+  "version": "1.7.0",
+  "description": "AI 时代的科学阅读：读英文时只在你大概不认识的词旁标一个中文小字，学会了它就消失；中英文文章都有 AI 阅读卡片，先给一句话、要点、框架和该细读的段落。",
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+  },
+  "permissions": [
+    "storage",
+    "activeTab",
+    "alarms"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:18000/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*",
+        "file:///*"
+      ],
+      "js": [
+        "store.js",
+        "auto-gloss.js",
+        "content.js",
+        "progressive-gloss.js",
+        "zh-review.js",
+        "vendor/readability/Readability.js",
+        "reader-extract.js",
+        "reader-log.js",
+        "reader-ui.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "忘言 Fishtrap",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
+  },
+  "optional_host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ],
+  "short_name": "忘言"
+}

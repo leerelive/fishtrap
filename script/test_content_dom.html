@@ -1,0 +1,62 @@
+<!doctype html><meta charset="utf-8"><title>Local reading DOM regression</title>
+<style>body{font:15px/1.6 sans-serif;margin:24px}iframe{width:900px;height:520px;border:1px solid #ccc}pre{white-space:pre-wrap}</style>
+<h1>Local reading DOM regression</h1><p>Uses the actual content.js with a fake model transport. No remote requests, video playback or ASR.</p>
+<pre id="results">Running…</pre><iframe id="fixture"></iframe>
+<script type="module">
+const report=document.querySelector('#results'),frame=document.querySelector('#fixture'),results=[];
+const settle=()=>new Promise(r=>setTimeout(r,20));
+function check(condition,label){if(!condition)throw new Error(label);results.push('PASS '+label);report.textContent=results.join('\n');}
+try{
+ const source=await(await fetch('../extension/store.js')).text()+'\n'+await(await fetch('../extension/content.js')).text();
+ frame.srcdoc=`<!doctype html><meta charset="utf-8"><ul><li id="nested">The policy preserves the original meaning.<p id="child">The child paragraph is translated once.</p></li></ul><input id="editor"><div id="fullscreen"><span id="caption" class="ytp-caption-segment" style="display:none">The stale subtitle is hidden.</span><span id="netflix" class="player-timedtext" style="visibility:hidden">The Netflix subtitle is hidden.</span></div><video id="video" style="width:200px;height:80px"></video>`;
+ await new Promise(r=>frame.onload=r);
+ const w=frame.contentWindow,d=w.document,requests=[],pending=[];let hold=false,listener,fullscreen=null,tick;
+ w.chrome={runtime:{lastError:null,onMessage:{addListener(fn){listener=fn;}},sendMessage(message,cb){requests.push(message);if(hold)pending.push({message,cb});else queueMicrotask(()=>cb({ok:true,translation:'译：'+message.text,source:'model',elapsedMs:10}));}}};
+ w.chrome.storage={local:{get(defaults,callback){const values={...defaults,meta:{schema:2},settings:{autoContext:false,pageTranslationEnabled:true}};callback?.(values);return Promise.resolve(values);}},onChanged:{addListener(){}}};
+ w.setInterval=fn=>{tick=fn;return 1;};w.clearInterval=()=>{};
+ Object.defineProperty(d,'fullscreenElement',{configurable:true,get:()=>fullscreen});
+ w.eval(source);
+ const send=message=>{let response;listener(message,{},r=>response=r);return response;};
+ const overlay=()=>d.getElementById('local-gloss-host');
+ const overlayText=()=>overlay().shadowRoot.textContent;
+ send({type:'page-translate'});await settle();
+ check(requests.filter(r=>r.text==='The policy preserves the original meaning.').length===1,'parent direct text retained once');
+ check(requests.filter(r=>r.text==='The child paragraph is translated once.').length===1,'nested child translated once');
+ check(requests.length===2,'parent does not duplicate child or hidden subtitle text');
+ check(d.querySelectorAll('[data-local-gloss="translation"]').length===2,'both translations inserted');
+ send({type:'page-clear'});
+ check(!d.querySelector('[data-local-gloss="translation"]'),'clear removes inserted translations');
+ requests.length=0;hold=true;
+ send({type:'subtitle-toggle',enabled:true});await settle();
+ check(requests.length===0,'hidden YouTube and Netflix captions ignored');
+ const caption=d.getElementById('caption');caption.style.display='inline';caption.textContent='The visible subtitle is pending.';tick();await settle();
+ check(requests.length===1,'visible caption starts one model request');
+ caption.style.display='none';tick();
+ check(overlayText().includes('未检测到已有字幕')&&!overlayText().includes('翻译中…'),'caption disappearance clears pending display immediately');
+ pending.shift().cb({ok:true,translation:'STALE SUBTITLE',source:'model'});await settle();
+ check(!overlayText().includes('STALE SUBTITLE'),'late hidden-caption translation discarded');
+ caption.style.display='inline';caption.textContent='The newest subtitle is shown.';tick();await settle();
+ check(requests.length===2,'latest subtitle resumes after request completion');
+ caption.textContent='The next subtitle waits.';tick();tick();
+ check(requests.length===2,'subtitle polling never queues parallel model requests');
+ pending.shift().cb({ok:true,translation:'STALE SECOND',source:'model'});await settle();tick();await settle();
+ check(requests.length===3,'only the latest caption gets the next request');
+ send({type:'subtitle-toggle',enabled:false});pending.shift().cb({ok:true,translation:'STALE OFF',source:'model'});await settle();
+ check(!overlayText().includes('STALE OFF'),'subtitle off rejects pending translation');
+ fullscreen=d.getElementById('fullscreen');d.dispatchEvent(new w.Event('fullscreenchange'));
+ check(overlay().parentElement===fullscreen,'overlay enters player fullscreen container');
+ fullscreen=null;d.dispatchEvent(new w.Event('fullscreenchange'));
+ check(overlay().parentElement===d.documentElement,'overlay returns after fullscreen exit');
+ fullscreen=d.getElementById('video');d.dispatchEvent(new w.Event('fullscreenchange'));
+ const native=send({type:'page-status'});
+ check(native.fullscreenUnsupported===true && !send({type:'subtitle-toggle',enabled:true}).enabled,'native video fullscreen reports limitation and refuses overlay subtitles');
+ fullscreen=null;d.dispatchEvent(new w.Event('fullscreenchange'));
+ send({type:'page-clear'});requests.length=0;
+ const node=d.getElementById('child').firstChild,range=d.createRange();range.selectNodeContents(node);w.getSelection().removeAllRanges();w.getSelection().addRange(range);
+ d.getElementById('child').dispatchEvent(new w.MouseEvent('mouseup',{bubbles:true}));await settle();
+ check(requests.length===0,'synthetic selection mouseup cannot start dictionary or model requests');
+ d.getElementById('editor').dispatchEvent(new w.MouseEvent('mouseup',{bubbles:true}));
+ check(!overlayText().includes('STALE SELECTION'),'synthetic input leaves no selected-word result');
+ report.dataset.status='passed';report.textContent+='\n\n'+results.length+' DOM checks passed.';
+}catch(error){report.dataset.status='failed';report.textContent+='\nFAIL '+error.stack;console.error(error);}
+</script>

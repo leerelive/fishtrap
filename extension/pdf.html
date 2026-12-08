@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PDF 翻译阅读器 · 忘言</title><link rel="stylesheet" href="vendor/pdfjs/web/pdf_viewer.css"><link rel="stylesheet" href="pdf.css"><link rel="stylesheet" href="content.css"></head>
+<body>
+<header class="app-header"><div><p class="eyebrow">忘言</p><h1>PDF 翻译阅读器</h1></div><label class="file-button">选择本地 PDF<input id="file-input" type="file" accept=".pdf,application/pdf"></label><span id="document-name">尚未选择文件</span></header>
+<div class="privacy-note">文件仅在本机解析，最大 30 MB。点击「翻译当前页」后，只将这一页提取的文本发送到你自己的 GPU 模型。侧栏提供双语对照，不覆盖 PDF 原文；扫描件 OCR 尚未支持。超大图片可能不显示，</div>
+<nav class="toolbar" aria-label="PDF 阅读和翻译控制">
+<div class="page-controls"><button id="prev-page" disabled aria-label="上一页">上一页</button><label>第 <input id="page-number" type="number" min="1" value="1" disabled aria-label="页码"> / <span id="page-total">0</span> 页</label><button id="next-page" disabled aria-label="下一页">下一页</button><label>缩放 <select id="zoom-select" disabled><option value="0.75">75%</option><option value="1" selected>100%</option><option value="1.25">125%</option><option value="1.5">150%</option><option value="2">200%</option></select></label></div>
+<div class="translation-controls"><button id="translate-page" class="primary" disabled>翻译当前页</button><button id="cancel-translation" disabled>取消翻译</button><button id="clear-translations" disabled>清除译文</button></div>
+</nav>
+<div id="status" role="status" aria-live="polite" data-state="empty">请选择一个有文字层的 PDF。</div>
+<main class="workspace">
+<section class="viewer" aria-label="PDF 原页"><div id="empty-state"><h2>从本地文件开始阅读</h2><p>保留原页排版，选择文字或点击侧栏原文定位。链接、表单和 PDF 脚本不会在此阅读器中执行。</p></div><div id="page-stage" class="page" hidden><canvas id="pdf-canvas" aria-label="PDF 当前页"></canvas><div id="text-layer" class="textLayer"></div><div id="highlight-layer" aria-hidden="true"></div></div></section>
+<aside class="bilingual-panel" data-local-gloss="pdf-sidebar"><div class="panel-heading"><h2>当前页双语对照</h2><p>按坐标和行距分块，双栏依次阅读。复杂表格、旋转文字的分块可能不准确。</p></div><div id="blocks"><p class="placeholder">载入 PDF 后，这里显示提取的原文。</p></div></aside>
+</main>
+<script src="store.js"></script><script src="content.js"></script><script type="module" src="pdf.js"></script></body></html>

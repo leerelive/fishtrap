@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" role="img" aria-label="Probability that you know a word, as a function of its difficulty">
+  <rect width="1000" height="380" rx="16" fill="#fbfaf6" stroke="#e2dfd6"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#66645e">
+    <rect x="560" y="50" width="350" height="250" fill="#dcebe2" opacity=".55"/>
+    <path d="M90 300H910M90 300V50" stroke="#a4a29b" stroke-width="1.5" fill="none"/>
+    <path d="M90 162H910" stroke="#e9a63a" stroke-width="1.5" stroke-dasharray="6 5"/>
+    <text x="96" y="155" fill="#9a6a12">P(know) = 0.55 — gloss everything below this line</text>
+    <path d="M90 58C330 62 440 80 520 138S680 280 910 294" stroke="#2f6b4c" stroke-width="4" fill="none"/>
+    <path d="M90 60C420 62 560 76 640 138S780 282 910 296" stroke="#2f6b4c" stroke-width="2.5" fill="none" stroke-dasharray="3 6" opacity=".7"/>
+    <text x="96" y="44">P(you know the word)</text><text x="760" y="324">harder words →</text><text x="96" y="324">← easier words</text>
+    <text x="574" y="74" fill="#24523b" font-weight="600">glossed</text><text x="250" y="110" fill="#66645e">left alone</text>
+    <g font-family="Georgia, serif" font-size="16" fill="#1d1d1b"><text x="150" y="346">make</text><text x="300" y="346">policy</text><text x="450" y="346">retain</text><text x="590" y="346">scrutiny</text><text x="740" y="346">ephemeral</text><text x="860" y="346">ligature</text></g>
+    <text x="700" y="212" fill="#24523b">after calibration the curve moves:</text><text x="700" y="232" fill="#24523b">a stronger reader sees fewer glosses</text>
+    <path d="M690 222l-34 -18" stroke="#24523b" stroke-width="1.5" marker-end="url(#m)"/>
+  </g>
+  <defs><marker id="m" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#24523b"/></marker></defs>
+</svg>

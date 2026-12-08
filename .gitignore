@@ -1,0 +1,60 @@
+node_modules
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+logs/
+
+# Runtime assets are reconstructed from pinned inputs before loading the extension.
+extension/dict-details/*.json
+extension/vendor/pdfjs/*
+!extension/vendor/pdfjs/LICENSE
+
+# Root data/ rule is reopened only for these existing synthetic inputs.
+!data/
+data/*
+!data/sense-eval-v1.json
+!data/sense-eval-holdout-v2.json
+!data/sense-eval-morphology.json
+!data/context-ui-fixtures/
+data/context-ui-fixtures/*
+!data/context-ui-fixtures/reader.html
+!data/baselines/
+data/baselines/*
+!data/baselines/context-v0.3.0/
+data/baselines/context-v0.3.0/*
+!data/baselines/context-v0.3.0/background.js
+!data/baselines/context-v0.3.0/snapshot.json
+!data/baselines/selection-upgrade/
+
+# Generated ECDICT difficulty metadata for automatic word annotations.
+/extension/vocabulary-index.json
+/extension/reading-resources.json
+/extension/dictionary-supplement.json
+
+# Private connection bootstrap; never commit bearer tokens.
+/extension/connection.local.json
+
+# Transient private connection writes from the gateway installer.
+/extension/.gateway-connection-*
+
+# Local deployment marker, never a source asset or credential container.
+/extension/local-update.json
+/extension/.reading-deploy-*
+!data/overfit-probe.json
+
+# Research notes, task logs, reports and review history stay on the working machines, not in the repository.
+/doc/tasks/
+/doc/*.txt
+/research_notes/
+/html/
+/reports/
+
+# Release packages built by script/package_extension.mjs.
+/dist/
+
+# Internal development notes stay out of the public repository.
+/doc/

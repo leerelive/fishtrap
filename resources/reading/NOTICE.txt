@@ -1,0 +1,36 @@
+Reading metadata source notices (snapshot 2026-12-07)
+
+Every source below may be redistributed. Licence details and how each is used: DATA-SOURCES.md.
+
+CEFR-J Wordlist Ver. 1.6 (2020-03-24), compiled by Yukio Tono, Tokyo University of Foreign Studies.
+https://www.cefr-j.org/download.html
+Free for research and commercial use provided the dataset is cited; copyright Tono Laboratory, TUFS.
+The original workbook, including its README and notices, is retained unchanged in the build cache.
+The metadata describes word/POS levels A1-B2, not sense-level difficulty and not an official
+Chinese examination syllabus.
+
+Octanove Vocabulary Profile C1/C2 (ver 1.0), Octanove Labs, via Open Language Profiles.
+https://github.com/openlanguageprofiles/olp-en-cefrj
+Creative Commons Attribution-ShareAlike 4.0 International.
+Supplies the C1 and C2 word/POS levels that CEFR-J does not cover.
+
+NGSL 1.2 (April 2023), Browne, C., Culligan, B., and Phillips, J.
+https://www.newgeneralservicelist.com/new-general-service-list
+Creative Commons Attribution-ShareAlike 4.0 International.
+https://creativecommons.org/licenses/by-sa/4.0/
+Both the ranked CSV and the separately published 52-word supplementary list
+are used. The pinned files and row counts remain separately identified.
+
+wordfreq 3.x, Robyn Speer. https://github.com/rspeer/wordfreq
+Data: Creative Commons Attribution-ShareAlike 4.0 International. wordfreq's data credits include
+SUBTLEX (Marc Brysbaert et al., freely available data, redistributed in wordfreq with the authors'
+permission), OpenSubtitles, Wikipedia, Google Books Ngrams and other sources listed in its README.
+resources/reading/frequency-rank.tsv is a lemma frequency rank derived from it and carries the same licence.
+
+ECDICT, skywind3000. https://github.com/skywind3000/ECDICT  MIT License.
+Used for Chinese glosses, exam-list tags, inflection relations and part-of-speech marks. Its
+bnc, frq, oxford and collins columns are not read by this project.
+
+The -ly adverb relation (word -> adjective base) is produced by a spelling rule over ECDICT
+part-of-speech marks in script/build_reading_resources.py. It is not an assertion of semantic
+transparency, learner knowledge or CEFR level.

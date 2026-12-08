@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-11-13T09:07:45.029Z",
+  "scope": "Targeted post-review homograph regression, not blind holdout.",
+  "cases": [
+    {
+      "id": "m01-saw-tool",
+      "partition": "morphology-regression",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "saw",
+        "context": "The carpenter sharpened the teeth of his saw.",
+        "targetStart": 41,
+        "targetEnd": 44
+      },
+      "reference": [
+        "锯",
+        "锯子"
+      ],
+      "expectedDisposition": "resolved"
+    },
+    {
+      "id": "m02-saw-cut",
+      "partition": "morphology-regression",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "saw",
+        "context": "Use this blade to saw the plank into two pieces.",
+        "targetStart": 18,
+        "targetEnd": 21
+      },
+      "reference": [
+        "锯",
+        "锯开"
+      ],
+      "expectedDisposition": "resolved"
+    },
+    {
+      "id": "m03-saw-see",
+      "partition": "morphology-regression",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "saw",
+        "context": "I saw a bright meteor crossing the sky last night.",
+        "targetStart": 2,
+        "targetEnd": 5
+      },
+      "reference": [
+        "看见",
+        "看到"
+      ],
+      "expectedDisposition": "resolved"
+    },
+    {
+      "id": "m04-left-adj",
+      "partition": "morphology-regression",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "left",
+        "context": "Turn the left handle to open the valve.",
+        "targetStart": 9,
+        "targetEnd": 13
+      },
+      "reference": [
+        "左边的",
+        "左侧的"
+      ],
+      "expectedDisposition": "resolved"
+    }
+  ]
+}

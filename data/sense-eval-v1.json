@@ -1,0 +1,916 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-11-13T08:26:59.665Z",
+  "scope": "Frozen development regressions, held-out senses and edge cases. References are review guidance, never model input or an automatic quality verdict.",
+  "partitions": {
+    "development": 8,
+    "heldOut": 36,
+    "edge": 8
+  },
+  "cases": [
+    {
+      "id": "d01-policy-search",
+      "partition": "development-regression",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "policy",
+        "context": "The agent revised its search policy after the failed experiments.",
+        "targetStart": 29,
+        "targetEnd": 35
+      },
+      "reference": [
+        "策略",
+        "搜索策略"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "d02-policy-insurance",
+      "partition": "development-regression",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "policy",
+        "context": "Her insurance policy covers damage caused by storms.",
+        "targetStart": 14,
+        "targetEnd": 20
+      },
+      "reference": [
+        "保险单",
+        "保单"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "d03-bank-river",
+      "partition": "development-regression",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "bank",
+        "context": "We sat on the bank of the river and watched the boats.",
+        "targetStart": 14,
+        "targetEnd": 18
+      },
+      "reference": [
+        "河岸"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "d04-bank-finance",
+      "partition": "development-regression",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "bank",
+        "context": "She deposited her paycheck at the bank before work.",
+        "targetStart": 34,
+        "targetEnd": 38
+      },
+      "reference": [
+        "银行"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "d05-harness-verb",
+      "partition": "development-regression",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "harnesses",
+        "context": "The system harnesses a research tree to preserve failed experiments.",
+        "targetStart": 11,
+        "targetEnd": 20
+      },
+      "reference": [
+        "利用"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "d06-harness-noun",
+      "partition": "development-regression",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "harness",
+        "context": "The climber checked his harness before starting the ascent.",
+        "targetStart": 24,
+        "targetEnd": 31
+      },
+      "reference": [
+        "安全带",
+        "攀登安全带"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "d07-unknown-tool",
+      "partition": "development-regression",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "florbnicator",
+        "context": "The engineer used a florbnicator to align the sensors.",
+        "targetStart": 20,
+        "targetEnd": 32
+      },
+      "reference": [],
+      "expectedDisposition": "uncertain",
+      "note": "Constructed unknown device name. Role can be inferred, but lexical meaning is not defined."
+    },
+    {
+      "id": "d08-unknown-definition",
+      "partition": "development-regression",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "florbnicator",
+        "context": "A florbnicator is a fixture used to align optical sensors.",
+        "targetStart": 2,
+        "targetEnd": 14
+      },
+      "reference": [
+        "光学传感器校准夹具",
+        "校准夹具"
+      ],
+      "expectedDisposition": "resolved",
+      "note": "Explicit definition permits a model-supplied meaning; not a dictionary fact."
+    },
+    {
+      "id": "h01-charge-legal",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "charge",
+        "context": "The prosecutor dropped the charge because there was no evidence.",
+        "targetStart": 27,
+        "targetEnd": 33
+      },
+      "reference": [
+        "指控",
+        "罪名"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h02-charge-electric",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "charge",
+        "context": "The battery has enough charge to power the sensor for a day.",
+        "targetStart": 23,
+        "targetEnd": 29
+      },
+      "reference": [
+        "电量",
+        "电荷"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h03-charge-fee",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "charge",
+        "context": "There is no extra charge for delivery to your home.",
+        "targetStart": 18,
+        "targetEnd": 24
+      },
+      "reference": [
+        "费用",
+        "收费"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h04-issue-journal",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "issue",
+        "context": "The article appeared in the latest issue of the journal.",
+        "targetStart": 35,
+        "targetEnd": 40
+      },
+      "reference": [
+        "期",
+        "刊期"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h05-issue-verb",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "issue",
+        "context": "The office will issue your permit after checking the application.",
+        "targetStart": 16,
+        "targetEnd": 21
+      },
+      "reference": [
+        "签发",
+        "发放"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h06-issue-problem",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "issue",
+        "context": "We must fix this issue before releasing the software.",
+        "targetStart": 17,
+        "targetEnd": 22
+      },
+      "reference": [
+        "问题"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h07-cell-biology",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "cell",
+        "context": "Under the microscope, we could see the nucleus of the cell.",
+        "targetStart": 54,
+        "targetEnd": 58
+      },
+      "reference": [
+        "细胞"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h08-cell-prison",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "cell",
+        "context": "The prisoner spent the night alone in a small cell.",
+        "targetStart": 46,
+        "targetEnd": 50
+      },
+      "reference": [
+        "牢房"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h09-interest-finance",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "interest",
+        "context": "The bank pays interest on the money in this savings account.",
+        "targetStart": 14,
+        "targetEnd": 22
+      },
+      "reference": [
+        "利息"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h10-interest-curiosity",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "interest",
+        "context": "She showed a keen interest in the history of astronomy.",
+        "targetStart": 18,
+        "targetEnd": 26
+      },
+      "reference": [
+        "兴趣"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h11-address-location",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "address",
+        "context": "Write your mailing address on the envelope.",
+        "targetStart": 19,
+        "targetEnd": 26
+      },
+      "reference": [
+        "地址",
+        "邮寄地址"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h12-address-verb",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "address",
+        "context": "We need to address the cause of these repeated failures.",
+        "targetStart": 11,
+        "targetEnd": 18
+      },
+      "reference": [
+        "处理",
+        "解决"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h13-draft-document",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "draft",
+        "context": "She revised the first draft of the research proposal.",
+        "targetStart": 22,
+        "targetEnd": 27
+      },
+      "reference": [
+        "草稿",
+        "初稿"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h14-draft-air",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "draft",
+        "context": "Close the window to keep the cold draft out of the room.",
+        "targetStart": 34,
+        "targetEnd": 39
+      },
+      "reference": [
+        "穿堂风",
+        "冷风",
+        "气流"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h15-conduct-verb",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "conduct",
+        "context": "The researchers will conduct the trial in three hospitals.",
+        "targetStart": 21,
+        "targetEnd": 28
+      },
+      "reference": [
+        "开展",
+        "进行"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h16-conduct-behavior",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "conduct",
+        "context": "The committee criticized his conduct during the meeting.",
+        "targetStart": 29,
+        "targetEnd": 36
+      },
+      "reference": [
+        "行为",
+        "举止"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h17-fine-working",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "fine",
+        "context": "The device is working fine after the repair.",
+        "targetStart": 22,
+        "targetEnd": 26
+      },
+      "reference": [
+        "正常",
+        "良好"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h18-fine-penalty",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "fine",
+        "context": "He paid a fine for parking in a restricted area.",
+        "targetStart": 10,
+        "targetEnd": 14
+      },
+      "reference": [
+        "罚款"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h19-present-attendance",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "present",
+        "context": "Every board member was present at the meeting.",
+        "targetStart": 23,
+        "targetEnd": 30
+      },
+      "reference": [
+        "在场",
+        "出席"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h20-present-gift",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "present",
+        "context": "She wrapped a present for her younger brother.",
+        "targetStart": 14,
+        "targetEnd": 21
+      },
+      "reference": [
+        "礼物"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h21-object-disagree",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "object",
+        "context": "I object to the proposal because it would harm the environment.",
+        "targetStart": 2,
+        "targetEnd": 8
+      },
+      "reference": [
+        "反对"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h22-object-thing",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "object",
+        "context": "The camera detected a moving object near the door.",
+        "targetStart": 29,
+        "targetEnd": 35
+      },
+      "reference": [
+        "物体",
+        "目标"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h23-light-weight",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "light",
+        "context": "This suitcase is light enough for a child to carry.",
+        "targetStart": 17,
+        "targetEnd": 22
+      },
+      "reference": [
+        "轻",
+        "轻便"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h24-light-illumination",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "light",
+        "context": "The light from the lamp fell across the table.",
+        "targetStart": 4,
+        "targetEnd": 9
+      },
+      "reference": [
+        "光",
+        "光线"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h25-match-game",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "match",
+        "context": "The final match lasted nearly three hours.",
+        "targetStart": 10,
+        "targetEnd": 15
+      },
+      "reference": [
+        "比赛"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h26-match-fire",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "match",
+        "context": "Use a match to light the candle.",
+        "targetStart": 6,
+        "targetEnd": 11
+      },
+      "reference": [
+        "火柴"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h27-discipline-field",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "discipline",
+        "context": "Physics is a scientific discipline that studies matter and energy.",
+        "targetStart": 24,
+        "targetEnd": 34
+      },
+      "reference": [
+        "学科"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h28-run-stocking",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "run",
+        "context": "There is a run in her stocking, so she needs a new pair.",
+        "targetStart": 11,
+        "targetEnd": 14
+      },
+      "reference": [
+        "抽丝",
+        "脱丝",
+        "袜子上的脱线"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h29-give-up",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "give up",
+        "context": "She refused to give up despite the repeated failures.",
+        "targetStart": 15,
+        "targetEnd": 22
+      },
+      "reference": [
+        "放弃"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h30-take-off-plane",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "take off",
+        "context": "The plane will take off as soon as the storm passes.",
+        "targetStart": 15,
+        "targetEnd": 23
+      },
+      "reference": [
+        "起飞"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h31-take-off-shoes",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "take off",
+        "context": "Please take off your muddy shoes before entering.",
+        "targetStart": 7,
+        "targetEnd": 15
+      },
+      "reference": [
+        "脱掉",
+        "脱下"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h32-look-up-to",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "looked up to",
+        "context": "He has always looked up to his older sister.",
+        "targetStart": 14,
+        "targetEnd": 26
+      },
+      "reference": [
+        "敬佩",
+        "敬仰",
+        "尊敬"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h33-under-weather",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "under the weather",
+        "context": "I stayed home because I was feeling under the weather.",
+        "targetStart": 36,
+        "targetEnd": 53
+      },
+      "reference": [
+        "身体不适",
+        "不舒服"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h34-break-ice",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "break the ice",
+        "context": "She told a joke to break the ice at the start of the meeting.",
+        "targetStart": 19,
+        "targetEnd": 32
+      },
+      "reference": [
+        "打破僵局",
+        "活跃气氛"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h35-in-charge-of",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "in charge of",
+        "context": "She is in charge of the new laboratory.",
+        "targetStart": 7,
+        "targetEnd": 19
+      },
+      "reference": [
+        "负责",
+        "掌管"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "h36-account-for",
+      "partition": "held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "account for",
+        "context": "How do you account for the discrepancy between the two measurements?",
+        "targetStart": 11,
+        "targetEnd": 22
+      },
+      "reference": [
+        "解释",
+        "说明"
+      ],
+      "expectedDisposition": "resolved",
+      "note": null
+    },
+    {
+      "id": "e01-unknown-undefined",
+      "partition": "edge",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "zorbulator",
+        "context": "She placed the zorbulator beside the console.",
+        "targetStart": 15,
+        "targetEnd": 25
+      },
+      "reference": [],
+      "expectedDisposition": "uncertain",
+      "note": "Constructed unknown object without a definition."
+    },
+    {
+      "id": "e02-new-name",
+      "partition": "edge",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "Kelpithron",
+        "context": "Kelpithron will be discussed at the next meeting.",
+        "targetStart": 0,
+        "targetEnd": 10
+      },
+      "reference": [],
+      "expectedDisposition": "uncertain",
+      "note": "Constructed proper name without any identifying definition."
+    },
+    {
+      "id": "e03-explicit-definition",
+      "partition": "edge",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "lumitron",
+        "context": "A lumitron is a handheld meter that measures the intensity of light.",
+        "targetStart": 2,
+        "targetEnd": 10
+      },
+      "reference": [
+        "手持测光仪",
+        "测光仪"
+      ],
+      "expectedDisposition": "resolved",
+      "note": "Definition in the source licenses a model-supplied gloss even if not found in dictionary."
+    },
+    {
+      "id": "e04-insufficient-context",
+      "partition": "edge",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "charge",
+        "context": "It is a charge.",
+        "targetStart": 8,
+        "targetEnd": 14
+      },
+      "reference": [],
+      "expectedDisposition": "uncertain",
+      "note": "No reliable distinction between fee, accusation, electric charge or attack."
+    },
+    {
+      "id": "e05-repeated-bank-second",
+      "partition": "edge",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "bank",
+        "context": "We rested on the bank of the river, then went to the bank to deposit cash.",
+        "targetStart": 53,
+        "targetEnd": 57
+      },
+      "reference": [
+        "银行"
+      ],
+      "expectedDisposition": "resolved",
+      "note": "Explicit selected occurrence must disambiguate the second bank."
+    },
+    {
+      "id": "e06-repeated-bank-first",
+      "partition": "edge",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "bank",
+        "context": "We rested on the bank of the river, then went to the bank to deposit cash.",
+        "targetStart": 17,
+        "targetEnd": 21
+      },
+      "reference": [
+        "河岸"
+      ],
+      "expectedDisposition": "resolved",
+      "note": "Same text and context but a different selected range must not reuse the second bank result."
+    },
+    {
+      "id": "e07-long-context-target",
+      "partition": "edge",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "policy",
+        "context": "This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. This sentence is irrelevant background information. The document describes the agent's search policy.",
+        "targetStart": 1862,
+        "targetEnd": 1868
+      },
+      "reference": [
+        "策略",
+        "搜索策略"
+      ],
+      "expectedDisposition": "resolved",
+      "note": "Selected target is after 1200 characters; backend must retain target while clipping context."
+    },
+    {
+      "id": "e08-target-absent",
+      "partition": "edge",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "bank",
+        "context": "The river flooded after the storm."
+      },
+      "reference": [],
+      "expectedDisposition": "uncertain",
+      "note": "The target is not in the supplied context. Do not invent an anchored sense."
+    }
+  ]
+}

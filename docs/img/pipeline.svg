@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-label="How a gloss is produced">
+  <rect width="1000" height="300" rx="16" fill="#fbfaf6" stroke="#e2dfd6"/>
+  <defs><marker id="a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9z" fill="#8a857a"/></marker></defs>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <g fill="#fff" stroke="#d9d6cf" stroke-width="1.5"><rect x="30" y="70" width="200" height="120" rx="12"/><rect x="275" y="70" width="200" height="120" rx="12"/><rect x="520" y="70" width="200" height="120" rx="12"/><rect x="765" y="70" width="205" height="120" rx="12" fill="#eaf3ee" stroke="#b9d3c5"/></g>
+    <g font-size="17" font-weight="600" fill="#1d1d1b"><text x="50" y="104">1 · Who are you?</text><text x="295" y="104">2 · Which words?</text><text x="540" y="104">3 · Which meaning?</text><text x="785" y="104">4 · Let go</text></g>
+    <g font-size="13.5" fill="#55524b">
+      <text x="50" y="130">A 2-minute check and</text><text x="50" y="149">your clicks estimate</text><text x="50" y="168">your vocabulary.</text>
+      <text x="295" y="130">A learner model predicts</text><text x="295" y="149">which words you</text><text x="295" y="168">probably don't know.</text>
+      <text x="540" y="130">Offline dictionary first;</text><text x="540" y="149">then your own model</text><text x="540" y="168">checks the sentence.</text>
+      <text x="785" y="130">Mark a word as known,</text><text x="785" y="149">or just keep reading:</text><text x="785" y="168">glosses thin out.</text>
+    </g>
+    <path d="M232 130h38M477 130h38M722 130h38" stroke="#8a857a" stroke-width="2" marker-end="url(#a)"/>
+    <path d="M868 194v44H130v-42" stroke="#2f6b4c" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#a)"/>
+    <text x="500" y="262" text-anchor="middle" font-size="14" fill="#2f6b4c">every lookup and every "I know this" feeds back into the estimate</text>
+    <text x="500" y="40" text-anchor="middle" font-size="14" fill="#8a857a">everything in steps 1, 2 and 4 runs on your machine · step 3 calls a model only if you configure one</text>
+  </g>
+</svg>

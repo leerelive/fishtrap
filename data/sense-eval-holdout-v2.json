@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-11-13T09:01:47.503Z",
+  "scope": "New word families frozen before final backend revision. Not disclosed to implementation agents. Constructed examples, not user telemetry. Direct model-assisted review required.",
+  "cases": [
+    {
+      "id": "n01-seal-animal",
+      "partition": "new-held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "seal",
+        "context": "The seal dived into the cold sea to catch fish.",
+        "targetStart": 4,
+        "targetEnd": 8
+      },
+      "reference": [
+        "海豹"
+      ],
+      "expectedDisposition": "resolved"
+    },
+    {
+      "id": "n02-seal-close",
+      "partition": "new-held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "seal",
+        "context": "Please seal the envelope before mailing it.",
+        "targetStart": 7,
+        "targetEnd": 11
+      },
+      "reference": [
+        "封好",
+        "封口"
+      ],
+      "expectedDisposition": "resolved"
+    },
+    {
+      "id": "n03-bat-animal",
+      "partition": "new-held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "bat",
+        "context": "A bat flew out of the cave at dusk.",
+        "targetStart": 2,
+        "targetEnd": 5
+      },
+      "reference": [
+        "蝙蝠"
+      ],
+      "expectedDisposition": "resolved"
+    },
+    {
+      "id": "n04-bat-sport",
+      "partition": "new-held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "bat",
+        "context": "The player hit the ball with a wooden bat.",
+        "targetStart": 38,
+        "targetEnd": 41
+      },
+      "reference": [
+        "球棒"
+      ],
+      "expectedDisposition": "resolved"
+    },
+    {
+      "id": "n05-spring-season",
+      "partition": "new-held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "spring",
+        "context": "The cherry trees bloom every spring.",
+        "targetStart": 29,
+        "targetEnd": 35
+      },
+      "reference": [
+        "春天",
+        "春季"
+      ],
+      "expectedDisposition": "resolved"
+    },
+    {
+      "id": "n06-spring-metal",
+      "partition": "new-held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "spring",
+        "context": "The mechanic replaced the broken spring in the suspension.",
+        "targetStart": 33,
+        "targetEnd": 39
+      },
+      "reference": [
+        "弹簧"
+      ],
+      "expectedDisposition": "resolved"
+    },
+    {
+      "id": "n07-current-water",
+      "partition": "new-held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "current",
+        "context": "The strong current carried the boat downstream.",
+        "targetStart": 11,
+        "targetEnd": 18
+      },
+      "reference": [
+        "水流"
+      ],
+      "expectedDisposition": "resolved"
+    },
+    {
+      "id": "n08-current-present",
+      "partition": "new-held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "current",
+        "context": "The current version supports offline reading.",
+        "targetStart": 4,
+        "targetEnd": 11
+      },
+      "reference": [
+        "当前的",
+        "现行的"
+      ],
+      "expectedDisposition": "resolved"
+    },
+    {
+      "id": "n09-pupil-eye",
+      "partition": "new-held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "pupil",
+        "context": "The doctor shone a light into the pupil of her eye.",
+        "targetStart": 34,
+        "targetEnd": 39
+      },
+      "reference": [
+        "瞳孔"
+      ],
+      "expectedDisposition": "resolved"
+    },
+    {
+      "id": "n10-pupil-student",
+      "partition": "new-held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "pupil",
+        "context": "Each pupil received a new textbook from the teacher.",
+        "targetStart": 5,
+        "targetEnd": 10
+      },
+      "reference": [
+        "学生"
+      ],
+      "expectedDisposition": "resolved"
+    },
+    {
+      "id": "n11-yield-crop",
+      "partition": "new-held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "yield",
+        "context": "The farm increased its wheat yield this year.",
+        "targetStart": 29,
+        "targetEnd": 34
+      },
+      "reference": [
+        "产量"
+      ],
+      "expectedDisposition": "resolved"
+    },
+    {
+      "id": "n12-yield-traffic",
+      "partition": "new-held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "yield",
+        "context": "Drivers must yield to pedestrians at the crossing.",
+        "targetStart": 13,
+        "targetEnd": 18
+      },
+      "reference": [
+        "让行",
+        "让路"
+      ],
+      "expectedDisposition": "resolved"
+    },
+    {
+      "id": "n13-put-up-with",
+      "partition": "new-held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "put up with",
+        "context": "I cannot put up with this noise any longer.",
+        "targetStart": 9,
+        "targetEnd": 20
+      },
+      "reference": [
+        "忍受"
+      ],
+      "expectedDisposition": "resolved"
+    },
+    {
+      "id": "n14-ran-out-of",
+      "partition": "new-held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "ran out of",
+        "context": "We ran out of fuel halfway through the journey.",
+        "targetStart": 3,
+        "targetEnd": 13
+      },
+      "reference": [
+        "用完",
+        "耗尽"
+      ],
+      "expectedDisposition": "resolved"
+    },
+    {
+      "id": "n15-ambiguous",
+      "partition": "new-held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "pitch",
+        "context": "It is a pitch.",
+        "targetStart": 8,
+        "targetEnd": 13
+      },
+      "reference": [],
+      "expectedDisposition": "uncertain"
+    },
+    {
+      "id": "n16-unknown",
+      "partition": "new-held-out",
+      "input": {
+        "type": "translate",
+        "mode": "context",
+        "text": "veltriquon",
+        "context": "They mentioned the veltriquon during the discussion.",
+        "targetStart": 19,
+        "targetEnd": 29
+      },
+      "reference": [],
+      "expectedDisposition": "uncertain"
+    }
+  ]
+}

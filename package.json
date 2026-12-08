@@ -1,0 +1,28 @@
+{
+  "name": "fishtrap",
+  "version": "1.7.0",
+  "description": "Fishtrap 忘言 — science-based reading for the age of AI: glosses for the English words you don't know, AI page cards for any article",
+  "scripts": {
+    "prepare:resources": "node script/prepare_resources.mjs",
+    "test": "node script/run_tests.mjs",
+    "test:pdf": "node script/test_pdf_viewer.mjs",
+    "package": "node script/package_extension.mjs",
+    "icons": "node script/build_icons.mjs",
+    "vendor:pdfjs": "node script/vendor_pdfjs.mjs",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "pdfjs-dist": "6.5.438",
+    "playwright": "1.65.0"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^9.39.5",
+    "globals": "^17.15.0"
+  }
+}

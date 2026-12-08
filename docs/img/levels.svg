@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-label="Four depths of reading and the four views of a page card">
+  <rect width="1000" height="300" rx="16" fill="#fbfaf6" stroke="#e2dfd6"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <text x="40" y="44" font-size="14" fill="#8a857a">HOW DEEP DO YOU WANT TO GO?</text>
+    <g fill="#2f6b4c"><rect x="40" y="70" width="200" height="34" rx="6" opacity=".35"/><rect x="40" y="118" width="390" height="34" rx="6" opacity=".55"/><rect x="40" y="166" width="610" height="34" rx="6" opacity=".78"/><rect x="40" y="214" width="920" height="34" rx="6"/></g>
+    <g font-size="15" font-weight="600" fill="#fff"><text x="54" y="92" fill="#173426">One line</text><text x="54" y="140">Key points</text><text x="54" y="188">Outline</text><text x="54" y="236">Close reading</text></g>
+    <g font-size="14" fill="#55524b"><text x="256" y="92">Is this worth my time at all?</text><text x="446" y="140">What does it claim, and on what evidence?</text><text x="666" y="188">How is the argument built?</text></g>
+    <text x="930" y="236" text-anchor="end" font-size="14" fill="#eaf3ee">Which paragraphs must I read myself?</text>
+    <text x="40" y="278" font-size="13" fill="#8a857a">Every point links to the paragraph it came from — the card is a map back into the text, not a replacement for it.</text>
+  </g>
+</svg>

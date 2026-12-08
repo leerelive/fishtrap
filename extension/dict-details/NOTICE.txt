@@ -1,0 +1,4 @@
+ECDICT by skywind3000, MIT license.
+Source: https://github.com/skywind3000/ECDICT
+Complete source CSV SHA256: d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc
+Raw translation and definition fields are retained. Candidate IDs are derived, not canonical sense IDs.

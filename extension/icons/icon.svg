@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- 忘言 / Fishtrap. "Once you have the fish, forget the trap; once you have the meaning, forget the words" (Zhuangzi).
+       The fish is drawn from the product's own parts: its body is a word, its tail is the small gloss beside it;
+       the faint bars are the lines of text it swims out of. Original artwork, MIT. -->
+  <rect width="128" height="128" rx="28" fill="#2f6b4c"/>
+  <rect x="18" y="26" width="70" height="11" rx="5.5" fill="#f7f3e8" opacity=".28"/>
+  <rect x="18" y="92" width="92" height="11" rx="5.5" fill="#f7f3e8" opacity=".28"/>
+  <path d="M20 64c10-17 34-21 56-9l8 5-8 5c-22 12-46 8-56-9z" fill="#f7f3e8"/>
+  <path d="M80 64l28-17c-5 11-5 23 0 34z" fill="#e9a63a"/>
+  <circle cx="38" cy="60" r="4.2" fill="#2f6b4c"/>
+</svg>

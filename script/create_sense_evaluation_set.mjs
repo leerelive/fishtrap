@@ -1,0 +1,75 @@
+// Frozen evaluation inputs/references. Reference glosses guide direct review;
+// they are never sent to the model or used as an automatic semantic pass rule.
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import { fileURLToPath } from 'node:url';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const cases=[];
+function add(id,partition,text,context,reference,options={}) {
+  let targetStart=-1, from=0;
+  for(let i=0;i<(options.occurrence||1);i++){targetStart=context.indexOf(text,from);from=targetStart+text.length;}
+  if(options.missingTarget)targetStart=-1;
+  if(targetStart<0&&!options.missingTarget)throw Error('Target not found: '+id);
+  cases.push({id,partition,input:{type:'translate',mode:'context',text,context,
+    ...(targetStart>=0?{targetStart,targetEnd:targetStart+text.length}:{})},reference,
+    expectedDisposition:options.uncertain?'uncertain':'resolved',note:options.note||null});
+}
+add('d01-policy-search','development-regression','policy','The agent revised its search policy after the failed experiments.',['策略','搜索策略']);
+add('d02-policy-insurance','development-regression','policy','Her insurance policy covers damage caused by storms.',['保险单','保单']);
+add('d03-bank-river','development-regression','bank','We sat on the bank of the river and watched the boats.',['河岸']);
+add('d04-bank-finance','development-regression','bank','She deposited her paycheck at the bank before work.',['银行']);
+add('d05-harness-verb','development-regression','harnesses','The system harnesses a research tree to preserve failed experiments.',['利用']);
+add('d06-harness-noun','development-regression','harness','The climber checked his harness before starting the ascent.',['安全带','攀登安全带']);
+add('d07-unknown-tool','development-regression','florbnicator','The engineer used a florbnicator to align the sensors.',[],{uncertain:true,note:'Constructed unknown device name. Role can be inferred, but lexical meaning is not defined.'});
+add('d08-unknown-definition','development-regression','florbnicator','A florbnicator is a fixture used to align optical sensors.',['光学传感器校准夹具','校准夹具'],{note:'Explicit definition permits a model-supplied meaning; not a dictionary fact.'});
+add('h01-charge-legal','held-out','charge','The prosecutor dropped the charge because there was no evidence.',['指控','罪名']);
+add('h02-charge-electric','held-out','charge','The battery has enough charge to power the sensor for a day.',['电量','电荷']);
+add('h03-charge-fee','held-out','charge','There is no extra charge for delivery to your home.',['费用','收费']);
+add('h04-issue-journal','held-out','issue','The article appeared in the latest issue of the journal.',['期','刊期']);
+add('h05-issue-verb','held-out','issue','The office will issue your permit after checking the application.',['签发','发放']);
+add('h06-issue-problem','held-out','issue','We must fix this issue before releasing the software.',['问题']);
+add('h07-cell-biology','held-out','cell','Under the microscope, we could see the nucleus of the cell.',['细胞']);
+add('h08-cell-prison','held-out','cell','The prisoner spent the night alone in a small cell.',['牢房']);
+add('h09-interest-finance','held-out','interest','The bank pays interest on the money in this savings account.',['利息']);
+add('h10-interest-curiosity','held-out','interest','She showed a keen interest in the history of astronomy.',['兴趣']);
+add('h11-address-location','held-out','address','Write your mailing address on the envelope.',['地址','邮寄地址']);
+add('h12-address-verb','held-out','address','We need to address the cause of these repeated failures.',['处理','解决']);
+add('h13-draft-document','held-out','draft','She revised the first draft of the research proposal.',['草稿','初稿']);
+add('h14-draft-air','held-out','draft','Close the window to keep the cold draft out of the room.',['穿堂风','冷风','气流']);
+add('h15-conduct-verb','held-out','conduct','The researchers will conduct the trial in three hospitals.',['开展','进行']);
+add('h16-conduct-behavior','held-out','conduct','The committee criticized his conduct during the meeting.',['行为','举止']);
+add('h17-fine-working','held-out','fine','The device is working fine after the repair.',['正常','良好']);
+add('h18-fine-penalty','held-out','fine','He paid a fine for parking in a restricted area.',['罚款']);
+add('h19-present-attendance','held-out','present','Every board member was present at the meeting.',['在场','出席']);
+add('h20-present-gift','held-out','present','She wrapped a present for her younger brother.',['礼物']);
+add('h21-object-disagree','held-out','object','I object to the proposal because it would harm the environment.',['反对']);
+add('h22-object-thing','held-out','object','The camera detected a moving object near the door.',['物体','目标']);
+add('h23-light-weight','held-out','light','This suitcase is light enough for a child to carry.',['轻','轻便']);
+add('h24-light-illumination','held-out','light','The light from the lamp fell across the table.',['光','光线']);
+add('h25-match-game','held-out','match','The final match lasted nearly three hours.',['比赛']);
+add('h26-match-fire','held-out','match','Use a match to light the candle.',['火柴']);
+add('h27-discipline-field','held-out','discipline','Physics is a scientific discipline that studies matter and energy.',['学科']);
+add('h28-run-stocking','held-out','run','There is a run in her stocking, so she needs a new pair.',['抽丝','脱丝','袜子上的脱线']);
+add('h29-give-up','held-out','give up','She refused to give up despite the repeated failures.',['放弃']);
+add('h30-take-off-plane','held-out','take off','The plane will take off as soon as the storm passes.',['起飞']);
+add('h31-take-off-shoes','held-out','take off','Please take off your muddy shoes before entering.',['脱掉','脱下']);
+add('h32-look-up-to','held-out','looked up to','He has always looked up to his older sister.',['敬佩','敬仰','尊敬']);
+add('h33-under-weather','held-out','under the weather','I stayed home because I was feeling under the weather.',['身体不适','不舒服']);
+add('h34-break-ice','held-out','break the ice','She told a joke to break the ice at the start of the meeting.',['打破僵局','活跃气氛']);
+add('h35-in-charge-of','held-out','in charge of','She is in charge of the new laboratory.',['负责','掌管']);
+add('h36-account-for','held-out','account for','How do you account for the discrepancy between the two measurements?',['解释','说明']);
+add('e01-unknown-undefined','edge','zorbulator','She placed the zorbulator beside the console.',[],{uncertain:true,note:'Constructed unknown object without a definition.'});
+add('e02-new-name','edge','Kelpithron','Kelpithron will be discussed at the next meeting.',[],{uncertain:true,note:'Constructed proper name without any identifying definition.'});
+add('e03-explicit-definition','edge','lumitron','A lumitron is a handheld meter that measures the intensity of light.',['手持测光仪','测光仪'],{note:'Definition in the source licenses a model-supplied gloss even if not found in dictionary.'});
+add('e04-insufficient-context','edge','charge','It is a charge.',[],{uncertain:true,note:'No reliable distinction between fee, accusation, electric charge or attack.'});
+const both='We rested on the bank of the river, then went to the bank to deposit cash.';
+add('e05-repeated-bank-second','edge','bank',both,['银行'],{occurrence:2,note:'Explicit selected occurrence must disambiguate the second bank.'});
+add('e06-repeated-bank-first','edge','bank',both,['河岸'],{occurrence:1,note:'Same text and context but a different selected range must not reuse the second bank result.'});
+add('e07-long-context-target','edge','policy','This sentence is irrelevant background information. '.repeat(35)+"The document describes the agent's search policy.",['策略','搜索策略'],{note:'Selected target is after 1200 characters; backend must retain target while clipping context.'});
+add('e08-target-absent','edge','bank','The river flooded after the storm.',[],{uncertain:true,missingTarget:true,note:'The target is not in the supplied context. Do not invent an anchored sense.'});
+const output={schemaVersion:1,createdAt:new Date().toISOString(),scope:'Frozen development regressions, held-out senses and edge cases. References are review guidance, never model input or an automatic quality verdict.',partitions:{development:8,heldOut:36,edge:8},cases};
+const target=path.join(root,'data/sense-eval-v1.json');
+if(fs.existsSync(target))throw Error('Frozen evaluation already exists; do not overwrite it silently');
+const text=JSON.stringify(output,null,2)+'\n';fs.writeFileSync(target,text);
+console.log(JSON.stringify({path:target,cases:cases.length,sha256:crypto.createHash('sha256').update(text).digest('hex')}));
