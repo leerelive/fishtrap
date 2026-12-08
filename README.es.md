@@ -15,7 +15,7 @@
 > *La nasa existe por el pez; cuando tienes el pez, puedes olvidar la nasa. Las palabras existen por el sentido; cuando tienes el sentido, puedes olvidar las palabras.*
 > — Zhuangzi, siglo IV a. C.
 
-**Fishtrap (忘言) es una extensión de navegador para una lectura con base científica en la era de la IA.** Hoy un modelo puede leerlo todo por ti. Fishtrap apuesta por lo contrario: sigues leyendo tú, con exactamente la ayuda que la investigación ha demostrado eficaz, y ni un punto más. Ayuda en dos escalas.
+**Fishtrap (忘言) es una extensión de Chrome para una lectura con base científica en la era de la IA.** Hoy un modelo puede leerlo todo por ti. Fishtrap apuesta por lo contrario: sigues leyendo tú, con exactamente la ayuda que la investigación ha demostrado eficaz, y ni un punto más. Ayuda en dos escalas.
 
 - **Dentro de la frase (páginas en inglés).** Mientras lees artículos científicos, noticias, documentación y ensayos, coloca una pequeña glosa en chino junto a las pocas palabras que probablemente no conoces, y nada junto a las que sí. Cuando aprendes una palabra, su glosa desaparece.
 - **A lo largo de la página (cualquier artículo, en inglés o en chino).** Una ficha de página generada por IA te dice en una línea qué sostiene el texto, y después sus puntos clave, su estructura y qué párrafos merecen una lectura detenida —cada uno enlazado con su origen—, para que decidas con qué profundidad leer antes de invertir una hora.
@@ -153,6 +153,8 @@ Más detalle: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) (en chino) · fuentes
 **Qué hemos medido, y sus límites.** Tabla de dificultad frente a datos de pruebas con aprendices: Spearman 0,76 (741 palabras reservadas). Con las etiquetas de un lector —290 palabras en cinco pasajes, 61 desconocidas— el modelo ordena las desconocidas por delante de las conocidas con un AUC de 0,90. Es un solo lector: tómese como prueba de viabilidad, no como referencia.
 
 ## Instalación
+
+Fishtrap es una extensión de Chrome (Manifest V3) y solo se ha probado en Chrome. Edge, Brave y otros navegadores basados en Chromium usan el mismo sistema de extensiones y deberían cargarla del mismo modo, pero no lo hemos verificado; Firefox y Safari aún no son compatibles.
 
 **Desde una versión publicada (sin herramientas de compilación).** Descarga `fishtrap-x.y.z.zip` desde [Releases](../../releases), descomprímelo, abre `chrome://extensions`, activa el **Modo de desarrollador**, pulsa **Cargar descomprimida** y elige la carpeta.
 

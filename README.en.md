@@ -15,7 +15,7 @@
 > *The fish trap exists because of the fish; once you have the fish, you can forget the trap. Words exist because of meaning; once you have the meaning, you can forget the words.*
 > — Zhuangzi, 4th century BCE
 
-**Fishtrap (忘言) is a browser extension for science-based reading in the age of AI.** A model can now read anything for you. Fishtrap makes the opposite bet: you still do the reading, with exactly the help that research shows to work, and no more. It helps at two scales.
+**Fishtrap (忘言) is a Chrome extension for science-based reading in the age of AI.** A model can now read anything for you. Fishtrap makes the opposite bet: you still do the reading, with exactly the help that research shows to work, and no more. It helps at two scales.
 
 - **In the sentence — on English pages.** While you read papers, news, documentation and essays, it puts a small Chinese gloss beside the few words you probably do not know, and nothing beside the ones you do. As you learn a word, its gloss disappears.
 - **Across the page — on any article, English or Chinese.** An AI page card tells you in one line what the text says, then its key points, its structure, and which paragraphs deserve a close read — each linked back to the source — so you can decide how deep to go before you spend the hour.
@@ -153,6 +153,8 @@ More detail: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) · data sources and li
 **What we measured, and its limits.** Difficulty table vs. learner test data: Spearman 0.76 (741 held-out words). On one reader's own labels — 290 words across five passages, 61 unknown — the model ranks unknown above known words with AUC 0.90. That is one reader; treat it as an existence proof, not a benchmark.
 
 ## Install
+
+Fishtrap is a Chrome extension (Manifest V3) and is tested on Chrome only. Edge, Brave and other Chromium-based browsers use the same extension system and should load it the same way, but we have not verified them; Firefox and Safari are not supported yet.
 
 **From a release (no build tools).** Download `fishtrap-x.y.z.zip` from [Releases](../../releases), unzip it, open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and choose the unzipped folder.
 
