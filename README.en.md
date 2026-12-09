@@ -240,6 +240,18 @@ Where this goes next:
 
 If you teach, study second-language acquisition, or simply read a lot in a language that is not your own, we would like to hear what you see.
 
+## Roadmap (TODO)
+
+Planned but not done yet, roughly in priority order.
+
+- [ ] **Text inside images.** English in screenshots, charts, posters and memes is out of reach today. Plan: recognise the text locally, gloss the words *you* are likely to miss, offer a full translation, and let you flip back to the original image.
+- [ ] **Papers.** Dedicated handling for arXiv HTML and PDF papers: reading cards per section (abstract, method, experiments, conclusion), terms explained once on first use, and figures, equations and citations that link back to where they are.
+- [ ] **X (Twitter) articles and threads.** Treat a whole thread as one piece of writing: find the actual text, drop the interface noise, give a one-line summary and key points, and gloss words at your level as usual.
+- [ ] **Zhihu articles and answers.** Reading cards for Chinese pages too: structure and close-reading pointers for an article; on a question page, a summary of each answer side by side so you can compare views; plus review of English words you looked up recently.
+- [ ] **Per-site understanding.** All of the above is one idea: a thin adapter for each site you read often that knows where the text is and how it is structured, so understanding, translation and reading cards fit that kind of content. More sites (Medium, Substack, WeChat articles, Reddit) as people ask.
+
+Tell us in an issue which one you want first, or which site you would like supported.
+
 ## Honest limitations
 
 - The interface is in Chinese only, and the difficulty table is built for Chinese-speaking learners between roughly CET-4 and CET-6.

@@ -240,6 +240,18 @@ Hacia dónde va esto:
 
 Si enseñas, investigas la adquisición de segundas lenguas o simplemente lees mucho en una lengua que no es la tuya, nos gustaría saber qué ves.
 
+## Hoja de ruta (TODO)
+
+Planeado pero aún no hecho, más o menos por prioridad.
+
+- [ ] **Texto dentro de imágenes.** Capturas, gráficos, carteles y memes: reconocer el texto en local, glosar las palabras según tu nivel, ofrecer traducción completa y volver a la imagen original.
+- [ ] **Artículos científicos.** Soporte específico para arXiv (HTML y PDF): tarjetas por sección, términos explicados la primera vez, y figuras, ecuaciones y citas enlazadas a su lugar.
+- [ ] **Artículos e hilos de X (Twitter).** Leer un hilo entero como un solo texto: resumen, puntos clave y glosas a tu nivel.
+- [ ] **Artículos y respuestas de Zhihu.** Tarjetas de lectura en páginas chinas; en una pregunta, cada respuesta resumida y comparada lado a lado.
+- [ ] **Comprensión por sitio.** Un adaptador ligero por sitio que sabe dónde está el texto y cómo se estructura, para ajustar comprensión, traducción y tarjetas. Más sitios según lo pidan los lectores.
+
+Cuéntanos en un issue cuál quieres primero.
+
 ## Limitaciones, con franqueza
 
 - La interfaz está solo en chino, y la tabla de dificultad está hecha para aprendices sinohablantes entre los niveles CET-4 y CET-6, aproximadamente.
